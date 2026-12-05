@@ -1,5 +1,13 @@
 # Автомобильный каталог SATAuto
 
+## Engineering overview (English)
+
+Public learning/demo project for collecting and querying vehicle listings. It separates ingestion, persistent synchronization state, PostgreSQL storage and a read-only catalogue API. The offline synthetic demo is the recommended first run; collection against third-party sources has coverage and availability limits.
+
+**Review:** [sync and recovery](docs/catalog-sync.md), [database schema](docs/database-schema.md), [JWT API](docs/catalog-api.md), and [integration tests](tests/test_integration.py).
+
+---
+
 Учебный проект по сбору и анализу автомобильных объявлений. Scrapy загружает данные SATAuto, PostgreSQL хранит объявления и позиции обхода, а веб-каталог показывает характеристики, цены и статус продажи. FastAPI даёт доступ к сохранённым данным через JWT и курсорную пагинацию.
 
 ## Быстрый показ
